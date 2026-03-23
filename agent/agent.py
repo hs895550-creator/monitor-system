@@ -370,8 +370,8 @@ def main(argv=None):
     p.add_argument("--config", default=str(Path(__file__).with_name("config.json")), help="配置文件路径")
     args = p.parse_args(argv)
 
-    if sys.platform not in ("win32", "darwin"):
-        raise SystemExit("仅支持 Windows 或 macOS")
+    if sys.platform not in ("win32", "darwin", "linux"):
+        raise SystemExit("不支持当前系统")
 
     if requests is None:
         raise SystemExit("缺少依赖：请安装 requests")
