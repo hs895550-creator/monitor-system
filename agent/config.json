@@ -1,0 +1,10 @@
+{
+  "employee_id": "E001",
+  "employee_name": "Tom",
+  "device_id": "D001",
+  "role": "member",
+  "leader_id": "L001",
+  "leader_name": "Jack",
+  "server_url": "http://127.0.0.1:8000/app_usage",
+  "interval": 5
+}

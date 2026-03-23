@@ -1,0 +1,9 @@
+requests
+PySide6
+pynput
+fastapi
+uvicorn
+pydantic
+pytesseract
+Pillow
+python-multipart
